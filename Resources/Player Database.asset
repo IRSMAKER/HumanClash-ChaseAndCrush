@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4e52fe14966b0b428a55b6f02446b10, type: 3}
+  m_Name: Player Database
+  m_EditorClassIdentifier: 
+  ProfileIcons:
+  - {fileID: 21300000, guid: 5953f36a0db24914683e2e8501bb3350, type: 3}
+  - {fileID: 21300000, guid: e191fa2c02df721428bf61e2745bae91, type: 3}
+  - {fileID: 21300000, guid: aa6d2d5e67a965746a09ce60e577ab26, type: 3}
+  - {fileID: 21300000, guid: 5bd5bf14ee338fa4cb73eea27845745d, type: 3}
+  - {fileID: 21300000, guid: f2376940e3f2fb541a995e72fbc287fc, type: 3}
+  - {fileID: 21300000, guid: caaaa4d5873e391499d6ef322622186c, type: 3}
+  - {fileID: 21300000, guid: 40db81ab6e7cbe942a1942252054b98b, type: 3}
+  - {fileID: 21300000, guid: 3399dfb4e08777b419775f5cc31228aa, type: 3}
+  - {fileID: 21300000, guid: b1a391f6d43754246971dc5337ba51f5, type: 3}
+  - {fileID: 21300000, guid: 603ce530687c0e34ba0d32f2e1dd33fc, type: 3}
+  - {fileID: 21300000, guid: 73522bc41a3bff647bb097eb894331b4, type: 3}
+  - {fileID: 21300000, guid: 40d2cce6c9f76cf4692945b744fe50fd, type: 3}
+  - {fileID: 21300000, guid: fc50e95bbdc3cae4bba302e7b0cf57f4, type: 3}
+  - {fileID: 21300000, guid: de34f0de7155f5b479cd43fcffe14758, type: 3}
+  - {fileID: 21300000, guid: 1c89e430f0d6f0a4c9e494d07ad3d4c9, type: 3}
+  - {fileID: 21300000, guid: 365acddbe13ef3646970ff854c2eface, type: 3}
+  - {fileID: 21300000, guid: 60f211fe9d66f874eb09279f4a7281cb, type: 3}
+  - {fileID: 21300000, guid: 8039cb46aceae0b418d069166d546707, type: 3}
+  - {fileID: 21300000, guid: 2a7c69538931fb4469c54982d095bc50, type: 3}
+  - {fileID: 21300000, guid: a8dec9ef64b480840abc119be5805043, type: 3}
+  - {fileID: 21300000, guid: 881a8ebf1c4132e4aa88c0098036bee5, type: 3}
+  - {fileID: 21300000, guid: 306db5b7308bde74e9d2f410412f5128, type: 3}
+  - {fileID: 21300000, guid: 29c0015a58c127b458b19c4d6d471d5b, type: 3}
+  - {fileID: 21300000, guid: 351285365ba8f4d4ab4aa0ec6b6b27b1, type: 3}
+  - {fileID: 21300000, guid: 259f9124c128cf84d8a39024bb0927f8, type: 3}
+  - {fileID: 21300000, guid: 8a6a9c29e9ba1514392b25dcdaf6ae1b, type: 3}
+  - {fileID: 21300000, guid: 3ace0e9425a6c114e88ed492b81f3a46, type: 3}
+  - {fileID: 21300000, guid: 7e743eda91b419f499339a63a8d21874, type: 3}
+  - {fileID: 21300000, guid: b45f75127cc6fbb4e9b3d91c69ea9a9f, type: 3}
+  InitialLevel: 1
+  InitialCoins: 50
+  InitialGems: 10
+  InitialScore: 0
